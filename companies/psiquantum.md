@@ -7,8 +7,8 @@ tracking_issue: 16
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-10
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-10
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`. No priority override on the issue.
+- **What to hunt:** 1) partner and researcher portal invite-token and role escalation; 2) cloud quantum access API key issuance and job-queue isolation; 3) published SDK and docs dependency integrity.
+- **What it means for WBC:** Quantum is a named Chicago 2050 big bet, and the state's quantum campus is the anchor.
 
 ## Findings
 
