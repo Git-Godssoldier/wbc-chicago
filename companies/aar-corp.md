@@ -7,8 +7,8 @@ tracking_issue: 7
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-10
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-10
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first Manufacturing name in seed order. No priority override on the issue.
+- **What to hunt:** 1) parts marketplace parameters for cross-tenant inventory and pricing leaks; 2) MRO EDI gateway certificate and order-injection checks; 3) investor-site CMS upload path and third-party embeds.
+- **What it means for WBC:** Aviation MRO anchors the region's manufacturing base and runs on partner-facing EDI.
 
 ## Findings
 
