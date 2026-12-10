@@ -85,4 +85,14 @@ surface the company already exposes publicly.
 
 Newest first. `never` means the roster was seeded and no suggestion has been issued yet.
 
-_No runs recorded yet._
+### 2026-12-10
+
+Five picks, rules 1-5 applied in order. All 25 notes are `status: active` with `last_swarmed: never` and `swarm_count: 0`, none has `priority` above 0 or an issue labelled `swarm-now`, and every note's Scoped surface lists three items, so rule 3's sort and rule 5's surface tiebreak leave all 25 tied. Rule 4's sector cap then sets the slate as one company per priority industry, earliest seed (lowest tracking issue) first inside each sector.
+
+- **BMO Bank N.A. — Finance & Insurance, issue #1.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Finance & Insurance name in seed order. Hunts: treasury and commercial card API auth on token issuance, refresh and revocation; mortgage origination funnel PII and session handling across the multi-step application; online/mobile banking MFA fallback and session timeout. WBC: Finance & Insurance is the region's densest priority-industry cluster and BMO runs its US bank from Chicago.
+- **AAR Corp. — Manufacturing, issue #7.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Manufacturing name in seed order. Hunts: parts marketplace parameters for cross-tenant inventory and pricing leaks; MRO EDI gateway certificate and order-injection checks; investor-site CMS upload path and third-party embeds. WBC: Aviation MRO anchors the region's manufacturing base and runs on partner-facing EDI.
+- **BNSF — Transportation, Distribution & Logistics, issue #10.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Transportation name in seed order. Hunts: shipment tracking waybill enumeration across customers; EDI gateway credential and mTLS posture on the public endpoint; intermodal booking rate and quote tampering. WBC: Freight rail is the distribution backbone the region sells to logistics tenants.
+- **ComEd — Clean Energy, issue #13.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Clean Energy name in seed order. Hunts: unauthenticated outage reporting and address-to-account enumeration; my-account billing session and guest pay-link flows; DER/interconnection portal uploads and applicant identity. WBC: Grid reliability is the clean-energy bet's prerequisite, and outage data is public infrastructure signal.
+- **PsiQuantum — Quantum, issue #16.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`. Hunts: partner and researcher portal invite-token and role escalation; cloud quantum access API key issuance and job-queue isolation; published SDK and docs dependency integrity. WBC: Quantum is a named Chicago 2050 big bet, and the state's quantum campus is the anchor.
+
+**Strongest company skipped:** Bank of America (issue #2) — identical `last_swarmed: never`, `swarm_count: 0` and a three-item scoped surface, held out only because BMO took the single Finance & Insurance slot in the sector spread.
