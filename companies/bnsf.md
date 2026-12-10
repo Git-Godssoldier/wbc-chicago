@@ -7,8 +7,8 @@ tracking_issue: 10
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-10
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-10
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first Transportation name in seed order. No priority override on the issue.
+- **What to hunt:** 1) shipment tracking waybill enumeration across customers; 2) EDI gateway credential and mTLS posture on the public endpoint; 3) intermodal booking rate and quote tampering.
+- **What it means for WBC:** Freight rail is the distribution backbone the region sells to logistics tenants.
 
 ## Findings
 
