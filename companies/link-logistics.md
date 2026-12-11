@@ -7,8 +7,8 @@ tracking_issue: 11
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-11
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-11
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first Transportation, Distribution & Logistics name in seed order (issue #11); rules 1, 2 and 5 left it tied, and rule 4's sector spread gave it its sector's slot.
+- **What to hunt:** 1) availability API enumeration for tenant and rent-roll data; 2) tenant portal lease-document access control across tenants; 3) billing surface pay flow and invoice tampering.
+- **What it means for WBC:** Industrial real estate is the inventory backbone the region sells to every logistics tenant it recruits.
 
 ## Findings
 
