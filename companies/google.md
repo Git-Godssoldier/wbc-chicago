@@ -7,8 +7,8 @@ tracking_issue: 18
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-12
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-12
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first still-eligible Digital Tech & AI name in seed order (issue #18); rules 1, 2 and 5 left it tied, and rule 4's sector spread gave it its sector's slot.
+- **What to hunt:** 1) API key and OAuth client exposure in published developer samples and SDK artifacts; 2) Workspace identity surfaces, specifically OAuth consent and callback redirect validation; 3) Cloud console project-switch and deep-link parameter handling.
+- **What it means for WBC:** Digital Tech & AI is the region's fastest-growing priority industry, and Google Cloud is the platform much of its smaller firms build on.
 
 ## Findings
 
