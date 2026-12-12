@@ -7,8 +7,8 @@ tracking_issue: 3
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-12
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-12
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first still-eligible Finance & Insurance name in seed order (issue #3); rules 1, 2 and 5 left it tied, and rule 4's sector spread gave it its sector's slot.
+- **What to hunt:** 1) merchant onboarding API authorization and cross-merchant object access; 2) Chase mobile web session handling, OTP/MFA fallback and deep-link redirect validation; 3) developer sandbox API-key scope and the sandbox-to-production boundary.
+- **What it means for WBC:** Finance & Insurance is the region's densest priority-industry cluster, and JPMorgan Chase runs one of its largest technology and operations presences.
 
 ## Findings
 
