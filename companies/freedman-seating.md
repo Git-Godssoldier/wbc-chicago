@@ -7,8 +7,8 @@ tracking_issue: 9
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-12
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-12
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first still-eligible Manufacturing name in seed order (issue #9); rules 1, 2 and 5 left it tied, and rule 4's sector spread gave it its sector's slot.
+- **What to hunt:** 1) product configurator and spec-sheet builder parameter tampering and saved-configuration IDOR; 2) dealer portal authentication and cross-dealer pricing and order access; 3) public quote request form injection, file upload and lead-notification flow.
+- **What it means for WBC:** Manufacturing's supplier tier is small firms running exactly these dealer and quote portals, so the exposure is regional rather than enterprise-scale.
 
 ## Findings
 
