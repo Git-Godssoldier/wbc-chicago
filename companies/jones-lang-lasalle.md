@@ -7,8 +7,8 @@ tracking_issue: 24
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-13
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-13
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first Professional Services name in seed order; rules 1, 2 and 5 left it tied.
+- **What to hunt:** 1) property listing and tenant apps — cross-tenant lease-document access; 2) research and data portals — unauthenticated report download and enumeration; 3) client reporting surfaces — share-link expiry and counterparty data exposure.
+- **What it means for WBC:** Professional Services is a named priority industry, and client reporting surfaces are where its counterparty data sits.
 
 ## Findings
 
