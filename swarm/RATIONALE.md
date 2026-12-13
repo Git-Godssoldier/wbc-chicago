@@ -55,11 +55,7 @@ Per company, in this order:
 Three places, written every run, so no single edit can lose it:
 
 1. `swarm/RATIONALE.md` (this file), **Run log** section: one dated entry per morning with the five
-   chosen, the rule that chose each, and the reasoning. ### 2026-12-13
-
-test probe
-
-Newest first.
+   chosen, the rule that chose each, and the reasoning.
 2. `companies/<slug>.md`, **Swarm rationale** section: the entry for that company, with the dated
    hunts and the WBC tie-in.
 3. The company's tracking issue: a comment with the same rationale, so the reasoning is visible to
@@ -89,6 +85,17 @@ surface the company already exposes publicly.
 
 Newest first. `never` means the roster was seeded and no suggestion has been issued yet.
 
+### 2026-12-13
+
+Five picks, rules 1-5 applied in order: cool-offs leave 10 of 25 eligible, all tied on rules 2, 3 and 5, so Rule 4's sector cap sets the slate. Full hunts are in each note and its issue comment.
+
+- **Cboe Global Markets — Finance & Insurance, #4.** Rule 3 (`never`, `0`, first seed order).
+- **CIBC — Finance & Insurance, #5.** Rule 3 (second Finance slot).
+- **Meta — Digital Tech & AI, #19.** Rule 3 (first seed order).
+- **Hyatt Hotels Corporation — Vibrancy: Sports, Arts & Tourism, #23.** Rule 3 (only eligible).
+- **Jones Lang LaSalle — Professional Services, #24.** Rule 3 (first seed order).
+
+**Strongest company skipped:** SDI Presence (#20) — identical `never`/`0`; its Digital Tech slot lost to Finance on seed order.
 ### 2026-12-12
 
 Five picks, rules 1-5 applied in order. The five suggested on 2026-12-11 (Bank of America, Mars Wrigley, Link Logistics, Invenergy, Salesforce) stay inside their 14-day cool-off until 2026-12-25, and the five from 2026-12-10 (BMO Bank N.A., AAR Corp., BNSF, ComEd, PsiQuantum) until 2026-12-24, so 15 of 25 notes are eligible. All 15 are `status: active` with `last_swarmed: never` and `swarm_count: 0`, none has `priority` above 0 or an issue labelled `swarm-now`, and every note's Scoped surface lists three items, so rules 2, 3 and 5 leave all 15 tied. Rule 4's sector cap sets the slate as one company per priority industry, earliest seed (lowest tracking issue) first inside each sector.
@@ -124,7 +131,3 @@ Five picks, rules 1-5 applied in order. All 25 notes are `status: active` with `
 - **PsiQuantum — Quantum, issue #16.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`. Hunts: partner and researcher portal invite-token and role escalation; cloud quantum access API key issuance and job-queue isolation; published SDK and docs dependency integrity. WBC: Quantum is a named Chicago 2050 big bet, and the state's quantum campus is the anchor.
 
 **Strongest company skipped:** Bank of America (issue #2) — identical `last_swarmed: never`, `swarm_count: 0` and a three-item scoped surface, held out only because BMO took the single Finance & Insurance slot in the sector spread.
-
-<!--xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-->
-
-<!--xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-->
