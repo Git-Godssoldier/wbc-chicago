@@ -7,8 +7,8 @@ tracking_issue: 19
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-13
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-13
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first Digital Tech & AI name in seed order; rules 1, 2 and 5 left it tied.
+- **What to hunt:** 1) Graph API and webhooks — object-level access and webhook hijack; 2) business and ads portals — role escalation across business accounts; 3) OAuth flows — redirect URI validation and token scope creep.
+- **What it means for WBC:** Digital Tech & AI is the region's fastest-growing priority industry, and Graph plus OAuth is the integration layer its smaller firms build on.
 
 ## Findings
 
