@@ -7,8 +7,8 @@ tracking_issue: 5
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-13
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-13
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, second Finance & Insurance name in seed order, filling the second slot rule 4 allows.
+- **What to hunt:** 1) US digital banking — session handling and OTP/MFA fallback paths; 2) wealth and investor portals — cross-account document access; 3) open banking endpoints — consent scope enforcement and token reuse.
+- **What it means for WBC:** CIBC is the direct-to-consumer edge of the region's banking employment base, where a session bug is customer-visible.
 
 ## Findings
 
