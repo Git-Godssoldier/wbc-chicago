@@ -55,7 +55,11 @@ Per company, in this order:
 Three places, written every run, so no single edit can lose it:
 
 1. `swarm/RATIONALE.md` (this file), **Run log** section: one dated entry per morning with the five
-   chosen, the rule that chose each, and the reasoning. Newest first.
+   chosen, the rule that chose each, and the reasoning. ### 2026-12-13
+
+test probe
+
+Newest first.
 2. `companies/<slug>.md`, **Swarm rationale** section: the entry for that company, with the dated
    hunts and the WBC tie-in.
 3. The company's tracking issue: a comment with the same rationale, so the reasoning is visible to
