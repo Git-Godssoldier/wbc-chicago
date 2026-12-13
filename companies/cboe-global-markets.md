@@ -7,8 +7,8 @@ tracking_issue: 4
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-13
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-13
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: never`, `swarm_count: 0`, first eligible Finance & Insurance name in seed order; rules 1, 2 and 5 left it tied, and rule 4's sector spread gave it Finance & Insurance's first of two slots.
+- **What to hunt:** 1) market data feeds and FIX gateway session authentication and per-symbol entitlement checks; 2) BIDS and member portals — cross-member indication exposure and parameter tampering; 3) public data dashboards — unauthenticated query parameter tampering and bulk export.
+- **What it means for WBC:** Finance & Insurance is the region's densest priority-industry cluster, and exchange-grade market data is the plumbing its trading firms run on.
 
 ## Findings
 
