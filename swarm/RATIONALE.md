@@ -32,4 +32,45 @@ Apply in order. The first rule that separates candidates decides; never skip ahe
    the newly seeded roster before anything repeats.
 4. **Sector spread.** Of the eligible set, do not pick more than two from the same `sector` when a
    third eligible company from another sector exists. This keeps coverage across WBC's priority
-   industries an
+   industries and stops a swarm from becoming a banking-and-airlines habit.
+5. **Surface size as the tiebreak.** When still tied, prefer the company whose note lists the larger
+   reachable surface, because a bigger surface makes a better swarm.
+
+If fewer than five companies are eligible, suggest only those; do not stretch the cadence to fill the
+slate. A short slate is the signal to grow the roster, not to repeat a company early.
+
+## What each suggestion must contain
+
+Per company, in this order:
+
+- **Why this company**: the rule that selected it (cadence, request, sector spread) with the note's
+  actual `last_swarmed` value as evidence.
+- **What to hunt**: three concrete hunts aimed at that company's own surface, taken from the
+  `Scoped surface` section of its note and made specific. Not "check for vulnerabilities".
+- **What it means for WBC**: one line tying the exposure to a WBC priority industry, so the output is
+  usable in an economic-development conversation and not just a pentest queue.
+
+## Where the rationale is saved
+
+Three places, written every run, so no single edit can lose it:
+
+1. `swarm/RATIONALE.md` (this file), **Run log** section: one dated entry per morning with the five
+   chosen, the rule that chose each, and the reasoning.
+2. `companies/<slug>.md`, **Swarm rationale** section: the entry for that company, with the dated
+   hunts and the WBC tie-in.
+3. The company's tracking issue: a comment with the same rationale, so the reasoning is visible to
+   anyone who works from issues rather than the repo.
+
+## State the routine maintains
+
+Per company note frontmatter:
+
+| field | meaning |
+|---|---|
+| `last_swarmed` | date a suggestion was issued for it; the cool-off clock |
+| `swarm_count` | suggestions issued, including ones never executed |
+| `open_findings` | mirrors the checkbox list on its issue |
+| `priority` | manual override, `0` for normal rotation |
+| `status` | `active`, `paused` (out of rotation, issue stays open), or `retired` |
+
+Never close a company iss
