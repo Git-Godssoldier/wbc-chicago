@@ -7,8 +7,8 @@ tracking_issue: 20
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-15
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-15
+
+- **Why this company:** Rule 3 (least recently swarmed) — `last_swarmed: never`, `swarm_count: 0`, first Digital Tech & AI note in seed order.
+- **What to hunt:** managed-service and citizen portal authentication and cross-tenant document access; staff augmentation microsite application intake and resume upload handling; public IT support endpoint ticket enumeration and unauthenticated ticket creation.
+- **What it means for WBC:** Digital Tech & AI is the region's fastest-growing priority industry, and SDI's citizen portals are its government-facing layer.
 
 ## Findings
 
