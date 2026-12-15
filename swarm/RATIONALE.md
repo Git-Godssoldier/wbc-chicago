@@ -73,4 +73,34 @@ Per company note frontmatter:
 | `priority` | manual override, `0` for normal rotation |
 | `status` | `active`, `paused` (out of rotation, issue stays open), or `retired` |
 
-Never close a company iss
+Never close a company issue for a finished swarm. Closing means out of scope.
+
+## Boundaries
+
+The suggestion is read-only reconnaissance planning plus note and issue writes in this repository. A
+swarm that actually probes a third-party system is a separate authorized run, and only ever against
+surface the company already exposes publicly.
+
+## Run log
+
+Newest first. `never` means the roster was seeded and no suggestion has been issued yet.
+
+### 2026-12-13
+
+Five picks, rules 1-5 applied in order: cool-offs leave 10 of 25 eligible, all tied on rules 2, 3 and 5, so Rule 4's sector cap sets the slate. Full hunts are in each note and its issue comment.
+
+- **Cboe Global Markets — Finance & Insurance, #4.** Rule 3 (`never`, `0`, first seed order).
+- **CIBC — Finance & Insurance, #5.** Rule 3 (second Finance slot).
+- **Meta — Digital Tech & AI, #19.** Rule 3 (first seed order).
+- **Hyatt Hotels Corporation — Vibrancy: Sports, Arts & Tourism, #23.** Rule 3 (only eligible).
+- **Jones Lang LaSalle — Professional Services, #24.** Rule 3 (first seed order).
+
+**Strongest company skipped:** SDI Presence (#20) — identical `never`/`0`; its Digital Tech slot lost to Finance on seed order.
+### 2026-12-12
+
+Five picks, rules 1-5 applied in order. The five suggested on 2026-12-11 (Bank of America, Mars Wrigley, Link Logistics, Invenergy, Salesforce) stay inside their 14-day cool-off until 2026-12-25, and the five from 2026-12-10 (BMO Bank N.A., AAR Corp., BNSF, ComEd, PsiQuantum) until 2026-12-24, so 15 of 25 notes are eligible. All 15 are `status: active` with `last_swarmed: never` and `swarm_count: 0`, none has `priority` above 0 or an issue labelled `swarm-now`, and every note's Scoped surface lists three items, so rules 2, 3 and 5 leave all 15 tied. Rule 4's sector cap sets the slate as one company per priority industry, earliest seed (lowest tracking issue) first inside each sector.
+
+- **JPMorgan Chase — Finance & Insurance, issue #3.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first still-eligible Finance & Insurance name in seed order. Hunts: merchant onboarding API authorization and cross-merchant object access; Chase mobile web session handling, OTP/MFA fallback and deep-link redirect validation; developer sandbox API-key scope and the sandbox-to-production boundary. WBC: Finance & Insurance is the region's densest priority-industry cluster, and JPMorgan Chase runs one of its largest technology and operations presences.
+- **Freedman Seating Company — Manufacturing, issue #9.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first still-eligible Manufacturing name in seed order. Hunts: product configurator and spec-sheet builder parameter tampering and saved-configuration IDOR; dealer portal authentication and cross-dealer pricing and order access; public quote request form injection, file upload and lead-notification flow. WBC: Manufacturing's supplier tier is small firms running exactly these dealer and quote portals, so the exposure is regional, not enterprise-scale.
+- **Eve International Logistics — Transportation, Distribution & Logistics, issue #12.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first still-eligible Transportation name in seed order. Hunts: freight quote engine rate and accessorial tampering; shipment tracking number enumeration for other customers' consignments; customer shipping portal authentication and bill-of-lading and customs document access control. WBC: Logistics is where the region's rail and intermodal advantage becomes white-collar jobs, and the quote-to-portal flow is the software it runs on.
+- **LanzaTech — Clean Energy, issue #15.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first still-eligible Clean Energy name in seed order. Hunts: partner portal authentication and cross-plant telemetry isolation; licensing data-room document access control and share-link expiry; investor site CMS upload paths and third-party 
