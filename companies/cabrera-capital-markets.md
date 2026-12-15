@@ -7,8 +7,8 @@ tracking_issue: 6
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-15
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-15
+
+- **Why this company:** Rule 3 (least recently swarmed) — `last_swarmed: never`, `swarm_count: 0`, the roster's only eligible Finance & Insurance note, so Rule 4's sector cap costs nothing.
+- **What to hunt:** public deal and research portal authentication and cross-client document access; client onboarding form injection, file upload and PII handling; municipal finance microsite CMS uploads and third-party embed integrity.
+- **What it means for WBC:** Finance & Insurance is the region's densest priority-industry cluster, and Cabrera is one of its few minority-owned municipal finance firms with a public client surface.
 
 ## Findings
 
