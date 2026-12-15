@@ -7,8 +7,8 @@ tracking_issue: 21
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: never
-swarm_count: 0
+last_swarmed: 2026-12-15
+swarm_count: 1
 open_findings: 0
 ---
 
@@ -30,7 +30,11 @@ first swarm replaces this list with what it actually finds; every later swarm re
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
 
-_No swarms recorded yet._
+### 2026-12-15
+
+- **Why this company:** Rule 3 (least recently swarmed) — `last_swarmed: never`, `swarm_count: 0`, second Digital Tech & AI note in seed order.
+- **What to hunt:** client Salesforce and CRM app guest-user object access and sharing-rule gaps; public web app builds for dependency and client-side secret exposure; partner integration endpoint authentication and cross-partner payload injection.
+- **What it means for WBC:** Small-firm Digital Tech delivery is how the region's mid-market companies get their software built, and Alligatortek is that tier's Salesforce shop.
 
 ## Findings
 
