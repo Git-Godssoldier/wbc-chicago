@@ -84,6 +84,14 @@ surface the company already exposes publicly.
 ## Run log
 
 Newest first. `never` means the roster was seeded and no suggestion has been issued yet.
+### 2026-12-16
+
+No picks. Rule 1 empties the slate: all 25 notes are `active` but inside their 14-day cool-off, `last_swarmed` 2026-12-10 to 2026-12-15, `swarm_count: 1`. No `priority` above 0, no `swarm-now` issue, so rules 2-5 never run and the cadence is not stretched.
+
+Cool-offs expire five at a time from 2026-12-24 (BMO #1, AAR #7, BNSF #10, ComEd #13, PsiQuantum #16), then 2026-12-25, -26, -27, -29; `roster/TOPUPS.md` is how to refill before then.
+
+**Strongest company skipped:** BMO Bank N.A. (#1) — first of the five tied on the earliest expiry, lowest tracking issue.
+
 ### 2026-12-15
 
 Five picks, rules 1-5 in order. The 20 notes swarmed 2026-12-10 to 2026-12-13 are inside their 14-day cool-off (free 2026-12-24 to 2026-12-27), leaving exactly five eligible: all `active`, `last_swarmed: never`, `swarm_count: 0`, no priority override, no `swarm-now` label, three scoped surfaces each. Rules 2, 3 and 5 leave all five tied, so the slate is the whole eligible set and rule 4's sector cap never binds. Full hunts are in each note and its issue comment.
