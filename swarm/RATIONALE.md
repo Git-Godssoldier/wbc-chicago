@@ -84,6 +84,13 @@ surface the company already exposes publicly.
 ## Run log
 
 Newest first. `never` means the roster was seeded and no suggestion has been issued yet.
+
+### 2026-12-20
+
+No picks: rule 1 empties the slate, all 25 notes in cool-off.
+
+**Strongest company skipped:** BMO Bank N.A. (#1).
+
 ### 2026-12-16
 
 No picks. Rule 1 empties the slate: all 25 notes are `active` but inside their 14-day cool-off, `last_swarmed` 2026-12-10 to 2026-12-15, `swarm_count: 1`. No `priority` above 0, no `swarm-now` issue, so rules 2-5 never run and the cadence is not stretched.
