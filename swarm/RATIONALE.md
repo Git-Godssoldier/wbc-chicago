@@ -85,6 +85,10 @@ surface the company already exposes publicly.
 
 Newest first. `never` means the roster was seeded and no suggestion has been issued yet.
 
+### 2026-12-22
+
+No picks: rule 1 empties the slate, all 25 notes in cool-off. Free from 2026-12-24.
+
 ### 2026-12-20
 
 No picks: rule 1 empties the slate, all 25 notes in cool-off.
