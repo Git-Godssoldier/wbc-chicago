@@ -7,8 +7,8 @@ tracking_issue: 1
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: 2026-12-10
-swarm_count: 1
+last_swarmed: 2026-12-26
+swarm_count: 2
 open_findings: 0
 ---
 
@@ -29,6 +29,12 @@ first swarm replaces this list with what it actually finds; every later swarm re
 ## Swarm rationale
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
+
+### 2026-12-26
+
+- **Why this company:** rule 3, least recently swarmed — was `last_swarmed: 2026-12-10`, `swarm_count: 1`, the roster's earliest cool-off expiry, free again from 2026-12-24. No priority override and no `swarm-now` label on issue #1.
+- **What to hunt:** 1) treasury and commercial card API token issuance, refresh and revocation on the public developer surface; 2) mortgage origination funnel PII persistence and session fixation across the multi-step application; 3) online/mobile banking MFA fallback and idle-timeout enforcement.
+- **What it means for WBC:** Finance & Insurance is the region's densest priority-industry cluster and BMO runs its US bank from Chicago.
 
 ### 2026-12-10
 
