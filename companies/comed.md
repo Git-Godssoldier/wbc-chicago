@@ -7,8 +7,8 @@ tracking_issue: 13
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: 2026-12-10
-swarm_count: 1
+last_swarmed: 2026-12-26
+swarm_count: 2
 open_findings: 0
 ---
 
@@ -29,6 +29,12 @@ first swarm replaces this list with what it actually finds; every later swarm re
 ## Swarm rationale
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
+
+### 2026-12-26
+
+- **Why this company:** rule 3, least recently swarmed — was `last_swarmed: 2026-12-10`, `swarm_count: 1`, tied on the roster's earliest cool-off expiry and first Clean Energy note in seed order. No priority override and no `swarm-now` label on issue #13.
+- **What to hunt:** 1) unauthenticated outage reporting and address-to-account enumeration; 2) my-account billing session handling and guest pay-link scope; 3) DER and interconnection portal upload validation and applicant identity proofing.
+- **What it means for WBC:** Grid reliability is the clean-energy bet's prerequisite, and outage data is public infrastructure signal.
 
 ### 2026-12-10
 
