@@ -85,6 +85,17 @@ surface the company already exposes publicly.
 
 Newest first. `never` means the roster was seeded and no suggestion has been issued yet.
 
+### 2026-12-26
+
+Five picks, rules 1-5 in order. The five swarmed on 2026-12-10 are 16 days out, past the 14-day cadence, so rule 1 frees them and nothing newer competes: all `active`, `last_swarmed: 2026-12-10`, `swarm_count: 1`, `priority: 0`, three scoped surfaces each, and none of the 25 open tracking issues carries a `swarm-now` label. Rule 3 (least recently swarmed) sets the slate; the five sit in five distinct sectors, so rule 4's cap cannot bind and rule 5 never runs. Full hunts are in each note and its issue comment.
+
+- **BMO Bank N.A. — Finance & Insurance, issue #1.** Rule 3: `2026-12-10`, `1`; earliest expiry in the roster. Hunts: online and mobile banking portals; treasury and commercial card APIs; mortgage origination funnels. WBC: Finance & Insurance is the region's densest priority-industry cluster and BMO runs its US bank from Chicago.
+- **AAR Corp. — Manufacturing, issue #7.** Rule 3: `2026-12-10`, `1`; first Manufacturing note in seed order. Hunts: parts marketplace and inventory portals; MRO supply-chain EDI surfaces; investor site. WBC: Aviation MRO anchors the region's manufacturing base and runs on partner-facing EDI.
+- **BNSF — Transportation, Distribution & Logistics, issue #10.** Rule 3: `2026-12-10`, `1`; first Transportation note in seed order. Hunts: shipment tracking and EDI; customer rail portals; intermodal booking. WBC: Freight rail is the distribution backbone the region sells to logistics tenants.
+- **ComEd — Clean Energy, issue #13.** Rule 3: `2026-12-10`, `1`; first Clean Energy note in seed order. Hunts: outage map and reporting; my-account billing portal; DER and interconnection portals. WBC: Grid reliability is the clean-energy bet's prerequisite, and outage data is public infrastructure signal.
+- **PsiQuantum — Quantum, issue #16.** Rule 3: `2026-12-10`, `1`; earliest expiry in the roster. Hunts: researcher and partner portals; cloud quantum access surfaces; public docs and SDKs. WBC: Quantum is a named Chicago 2050 big bet, and the state's quantum campus is the anchor.
+
+**Strongest company skipped:** Bank of America (#2) — `last_swarmed: 2026-12-11`, `swarm_count: 1`, a surface the same size as BMO's, but a day behind it in rule 3; it leads the 2026-12-11 batch (Mars Wrigley #8, Link Logistics #11, Invenergy #14, Salesforce #17), all eligible since 2026-12-25.
 ### 2026-12-22
 
 No picks: rule 1 empties the slate, all 25 notes in cool-off. Free from 2026-12-24.
@@ -105,15 +116,15 @@ Cool-offs expire five at a time from 2026-12-24 (BMO #1, AAR #7, BNSF #10, ComEd
 
 ### 2026-12-15
 
-Five picks, rules 1-5 in order. The 20 notes swarmed 2026-12-10 to 2026-12-13 are inside their 14-day cool-off (free 2026-12-24 to 2026-12-27), leaving exactly five eligible: all `active`, `last_swarmed: never`, `swarm_count: 0`, no priority override, no `swarm-now` label, three scoped surfaces each. Rules 2, 3 and 5 leave all five tied, so the slate is the whole eligible set and rule 4's sector cap never binds. Full hunts are in each note and its issue comment.
+Five picks, rules 1-5 in order. The 20 notes swarmed 2026-12-10 to 2026-12-13 sat inside their 14-day cool-off, leaving exactly five eligible, all `active` with `last_swarmed: never` and `swarm_count: 0`, so rules 2, 3 and 5 left them tied and rule 4's cap never bound. Full hunts are in each note and its issue comment.
 
-- **Cabrera Capital Markets, LLC — Finance & Insurance, issue #6.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`; the roster's only eligible Finance & Insurance note. Hunts: public deal and research portal authentication and cross-client document access; client onboarding form injection, file upload and PII handling; municipal finance microsite CMS uploads and third-party embed integrity. WBC: Finance & Insurance is the region's densest priority-industry cluster, and Cabrera is one of its few minority-owned municipal finance firms with a public client surface.
-- **Gensler — Professional Services, issue #25.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`; the only eligible Professional Services note. Hunts: project and portfolio microsite CMS upload paths and deep-link parameter handling; public asset and spec library enumeration for client-only material; client collaboration portal invite-token and cross-project access control. WBC: Professional Services carries the region's design and build economy, and the portfolio microsite is where it advertises itself.
-- **SDI Presence, LLC — Digital Tech & AI, issue #20.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`; first Digital Tech & AI note in seed order. Hunts: managed-service and citizen portal authentication and cross-tenant document access; staff augmentation microsite application intake and resume upload handling; public IT support endpoint ticket enumeration and unauthenticated ticket creation. WBC: Digital Tech & AI is the region's fastest-growing priority industry, and SDI's citizen portals are its government-facing layer.
-- **Alligatortek — Digital Tech & AI, issue #21.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`; second Digital Tech & AI note in seed order. Hunts: client Salesforce and CRM app guest-user object access and sharing-rule gaps; public web app builds for dependency and client-side secret exposure; partner integration endpoint authentication and cross-partner payload injection. WBC: Small-firm Digital Tech delivery is how the region's mid-market companies get their software built, and Alligatortek is that tier's Salesforce shop.
-- **Burwood Group — Digital Tech & AI, issue #22.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`; third Digital Tech & AI note in seed order, taken because the sector cap holds back no company from a waiting sector. Hunts: client cloud and network portal authentication and cross-client inventory visibility; consulting microsite lead-intake and content injection; managed-service endpoint exposure and stale integration credentials. WBC: Managed cloud and network services are the infrastructure layer Digital Tech & AI promises, and the client portal is where that trust is exposed.
+- **Cabrera Capital Markets, LLC — Finance & Insurance, issue #6.** Rule 3 (`never`, `0`; the only eligible Finance note).
+- **Gensler — Professional Services, issue #25.** Rule 3 (`never`, `0`; the only eligible Professional Services note).
+- **SDI Presence, LLC — Digital Tech & AI, issue #20.** Rule 3 (`never`, `0`; first Digital Tech note in seed order).
+- **Alligatortek — Digital Tech & AI, issue #21.** Rule 3 (`never`, `0`; second Digital Tech note in seed order).
+- **Burwood Group — Digital Tech & AI, issue #22.** Rule 3 (`never`, `0`; third Digital Tech note in seed order).
 
-**Strongest company skipped:** BMO Bank N.A. (#1), AAR Corp. (#7), BNSF (#10), ComEd (#13) and PsiQuantum (#16) share the earliest cool-off expiry, `last_swarmed: 2026-12-10`, free again 2026-12-24; held out purely by rule 1, not by any ranking.
+**Strongest company skipped:** BMO Bank N.A. (#1), AAR Corp. (#7), BNSF (#10), ComEd (#13) and PsiQuantum (#16) shared the earliest cool-off expiry, `last_swarmed: 2026-12-10`, free again 2026-12-24; held out purely by rule 1, not by any ranking.
 
 ### 2026-12-13
 
