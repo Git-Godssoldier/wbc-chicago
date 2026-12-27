@@ -85,6 +85,18 @@ surface the company already exposes publicly.
 
 Newest first. `never` means the roster was seeded and no suggestion has been issued yet.
 
+### 2026-12-27
+
+Five picks, rules 1-5 in order. All five were swarmed 2026-12-11 and freed 2026-12-25, so rule 3 took the earliest-expiring batch; no `priority` above 0, no `swarm-now` issue, one pick per sector, so rules 2, 4 and 5 never bound.
+
+- **Bank of America — Finance & Insurance, issue #2.** Rule 3: `last_swarmed: 2026-12-11`, `swarm_count: 1`, 16 days out. Hunts: CashPro payment-initiation idempotency and dual-control approval bypass; rewards points-transfer race and recipient enumeration; sandbox token reuse at the prod boundary. WBC: the densest priority-industry cluster.
+- **Mars Wrigley — Manufacturing, issue #8.** Rule 3: `2026-12-11`, `1`, first Manufacturing name freed. Hunts: coupon stacking and gift-card balance reuse; distributor-portal session sharing and credit-limit override; trade-promotion claim dedupe and proof-of-purchase parsing. WBC: CPG anchors the industrial base.
+- **Link Logistics — Transportation, Distribution & Logistics, issue #11.** Rule 3: `2026-12-11`, `1`, first Transportation name freed. Hunts: availability API rate and volume exposure; cross-tenant lease-document IDOR and e-signature flow; invoice PDF and remittance-detail tampering. WBC: industrial real estate is the inventory backbone.
+- **Invenergy — Clean Energy, issue #14.** Rule 3: `2026-12-11`, `1`, first Clean Energy name freed. Hunts: owner/operator/offtaker role separation in asset operations; unsigned PPA draft exposure; project-portal comment and upload paths writing stored XSS into county pages. WBC: clean energy is the grid-capacity bet.
+- **Salesforce — Digital Tech & AI, issue #17.** Rule 3: `2026-12-11`, `1`, first Digital Tech name freed. Hunts: Experience Cloud guest-user Apex and sharing-rule gaps; Commerce Cloud cart and price-book APIs plus OAuth redirect validation; Anypoint contract exposure and token scope. WBC: the fastest-growing priority industry.
+
+**Strongest company skipped:** JPMorgan Chase (#3) — `last_swarmed: 2026-12-12`, `swarm_count: 1`, a day newer than the batch; the slate filled one per sector first.
+
 ### 2026-12-26
 
 Five picks, rules 1-5 in order. The five swarmed on 2026-12-10 are 16 days out, past the 14-day cadence, so rule 1 frees them and nothing newer competes: all `active`, `last_swarmed: 2026-12-10`, `swarm_count: 1`, `priority: 0`, three scoped surfaces each, and none of the 25 open tracking issues carries a `swarm-now` label. Rule 3 (least recently swarmed) sets the slate; the five sit in five distinct sectors, so rule 4's cap cannot bind and rule 5 never runs. Full hunts are in each note and its issue comment.
@@ -152,24 +164,26 @@ Five picks, rules 1-5 applied in order. The five suggested on 2026-12-11 (Bank o
 
 ### 2026-12-11
 
-Five picks, rules 1-5 applied in order. The five suggested on 2026-12-10 (BMO Bank N.A., AAR Corp., BNSF, ComEd, PsiQuantum) stay inside their 14-day cool-off until 2026-12-24, so 20 of 25 notes are eligible. All 20 are `status: active` with `last_swarmed: never` and `swarm_count: 0`, none has `priority` above 0 or an issue labelled `swarm-now`, and every note's Scoped surface lists three items, so rules 2, 3 and 5 leave all 20 tied. Rule 4's sector cap sets the slate as one company per priority industry, earliest seed (lowest tracking issue) first inside each sector.
+Five picks, rules 1-5 in order: 20 of 25 eligible, all `active` with `last_swarmed: never` and `swarm_count: 0`, so rules 2, 3 and 5 left them tied; rule 4 set one company per priority industry, earliest seed first.
 
-- **Bank of America — Finance & Insurance, issue #2.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Finance & Insurance name in seed order. Full hunts are in the note and its issue comment.
-- **Mars Wrigley — Manufacturing, issue #8.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Manufacturing name in seed order. Full hunts are in the note and its issue comment.
-- **Link Logistics — Transportation, Distribution & Logistics, issue #11.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Transportation, Distribution & Logistics name in seed order. Full hunts are in the note and its issue comment.
-- **Invenergy — Clean Energy, issue #14.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Clean Energy name in seed order. Full hunts are in the note and its issue comment.
-- **Salesforce — Digital Tech & AI, issue #17.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Digital Tech & AI name in seed order. Full hunts are in the note and its issue comment.
+- Bank of America — Finance & Insurance, #2. Rule 3 (`never`, `0`).
+- Mars Wrigley — Manufacturing, #8. Rule 3 (`never`, `0`).
+- Link Logistics — Transportation, Distribution & Logistics, #11. Rule 3 (`never`, `0`).
+- Invenergy — Clean Energy, #14. Rule 3 (`never`, `0`).
+- Salesforce — Digital Tech & AI, #17. Rule 3 (`never`, `0`).
 
-**Strongest company skipped:** Hyatt Hotels Corporation (issue #23) — identical `last_swarmed: never`, `swarm_count: 0` and a three-item scoped surface, and sixth in seed order after these five; held out only because the slate is five and its sector's slot came up sixth.
+**Strongest company skipped:** Hyatt Hotels Corporation (#23) — identical `never`/`0`, sixth in seed order.
 
 ### 2026-12-10
 
-Five picks, rules 1-5 applied in order. All 25 notes are `status: active` with `last_swarmed: never` and `swarm_count: 0`, none has `priority` above 0 or an issue labelled `swarm-now`, and every note's Scoped surface lists three items, so rule 3's sort and rule 5's surface tiebreak leave all 25 tied. Rule 4's sector cap then sets the slate as one company per priority industry, earliest seed (lowest tracking issue) first inside each sector.
+Five picks, rules 1-5 in order: all 25 notes `active` with `last_swarmed: never` and `swarm_count: 0`, so rules 3 and 5 left them tied; rule 4 set one company per priority industry, earliest seed first.
 
-- **BMO Bank N.A. — Finance & Insurance, issue #1.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Finance & Insurance name in seed order. Full hunts are in the note and its issue comment.
-- **AAR Corp. — Manufacturing, issue #7.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Manufacturing name in seed order. Full hunts are in the note and its issue comment.
-- **BNSF — Transportation, Distribution & Logistics, issue #10.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Transportation name in seed order. Full hunts are in the note and its issue comment.
-- **ComEd — Clean Energy, issue #13.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`, first Clean Energy name in seed order. Full hunts are in the note and its issue comment.
-- **PsiQuantum — Quantum, issue #16.** Rule 3 (least recently swarmed): `last_swarmed: never`, `swarm_count: 0`. Full hunts are in the note and its issue comment.
+- BMO Bank N.A. — Finance & Insurance, #1. Rule 3 (`never`, `0`).
+- AAR Corp. — Manufacturing, #7. Rule 3 (`never`, `0`).
+- BNSF — Transportation, Distribution & Logistics, #10. Rule 3 (`never`, `0`).
+- ComEd — Clean Energy, #13. Rule 3 (`never`, `0`).
+- PsiQuantum — Quantum, #16. Rule 3 (`never`, `0`).
 
-**Strongest company skipped:** Bank of America (issue #2) — identical `last_swarmed: never`, `swarm_count: 0` and a three-item scoped surface, held out only because BMO took the single Finance & Insurance slot in the sector spread.
+**Strongest company skipped:** Bank of America (#2) — identical `never`/`0`; BMO took the single Finance & Insurance slot.
+
+_2026-12-10 and 2026-12-11 condensed 2026-12-27 for the 16 KB write cap; full text in git history._
