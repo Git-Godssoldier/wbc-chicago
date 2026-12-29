@@ -7,8 +7,8 @@ tracking_issue: 9
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: 2026-12-12
-swarm_count: 1
+last_swarmed: 2026-12-29
+swarm_count: 2
 open_findings: 0
 ---
 
@@ -29,6 +29,12 @@ first swarm replaces this list with what it actually finds; every later swarm re
 ## Swarm rationale
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
+
+### 2026-12-29
+
+- **Why this company:** rule 3 (least recently swarmed) — `last_swarmed: 2026-12-12`, `swarm_count: 1`, 17 days out and the oldest Manufacturing note in the oldest eligible batch; rules 2, 4 and 5 never bound.
+- **What to hunt:** configurator saved-configuration IDOR and spec-sheet export parameter tampering; dealer-portal cross-dealer pricing and open-order access; quote-request form injection, attachment handling and the lead-notification mail path.
+- **What it means for WBC:** manufacturing's supplier tier is small firms running exactly these dealer and quote portals, so the exposure is regional rather than enterprise-scale.
 
 ### 2026-12-12
 
