@@ -7,8 +7,8 @@ tracking_issue: 12
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: 2026-12-12
-swarm_count: 1
+last_swarmed: 2026-12-29
+swarm_count: 2
 open_findings: 0
 ---
 
@@ -29,6 +29,12 @@ first swarm replaces this list with what it actually finds; every later swarm re
 ## Swarm rationale
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
+
+### 2026-12-29
+
+- **Why this company:** rule 3 (least recently swarmed) — `last_swarmed: 2026-12-12`, `swarm_count: 1`, 17 days out and the oldest Transportation note in the oldest eligible batch; rules 2, 4 and 5 never bound.
+- **What to hunt:** freight quote-engine rate and accessorial tampering replayed at booking; tracking-number enumeration exposing other shippers' consignments and delivery addresses; customer-portal BOL and customs documents fetched by unscoped ID, plus upload-path injection.
+- **What it means for WBC:** logistics is where the region's rail and intermodal edge becomes white-collar jobs, and the quote-to-portal flow is the software it runs on.
 
 ### 2026-12-12
 
