@@ -87,8 +87,6 @@ Newest first. `never` means the roster was seeded and no suggestion has been iss
 
 ### 2026-12-29
 
-### 2026-12-29
-
 Five picks, rules 1-5 in order. Fifteen notes are past cool-off today and the 2026-12-12 batch is the oldest, so rule 3 takes it whole; its five companies sit in five sectors, so rule 4's cap cannot bind. Every eligible note is `priority: 0` and none of the 25 open tracking issues carries a `swarm-now` label, so rule 2 never fires; equal three-item surfaces leave rule 5 unused.
 
 - **Eve International Logistics — Transportation, Distribution & Logistics, issue #12.** Rule 3: `last_swarmed: 2026-12-12`, `swarm_count: 1`, 17 days out and the oldest Transportation note in the oldest eligible batch. Hunts: freight quote-engine rate and accessorial tampering replayed at booking; tracking-number enumeration exposing other shippers' consignments and delivery addresses; customer-portal BOL and customs documents fetched by unscoped ID, plus upload-path injection. WBC: logistics is where the region's rail and intermodal edge becomes white-collar jobs, and the quote-to-portal flow is the software it runs on.
