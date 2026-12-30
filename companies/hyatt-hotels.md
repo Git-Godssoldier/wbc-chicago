@@ -7,8 +7,8 @@ tracking_issue: 23
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: 2026-12-13
-swarm_count: 1
+last_swarmed: 2026-12-30
+swarm_count: 2
 open_findings: 0
 ---
 
@@ -29,6 +29,12 @@ first swarm replaces this list with what it actually finds; every later swarm re
 ## Swarm rationale
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
+
+### 2026-12-30
+
+- **Why this company:** rule 3, least recently swarmed — `last_swarmed: 2026-12-13`, `swarm_count: 1`, 17 days out and the oldest Vibrancy: Sports, Arts & Tourism note in the oldest eligible batch, and the only Vibrancy: Sports, Arts & Tourism name in this batch, so it took that sector's slot under rule 4; rules 1, 2 and 5 left it tied.
+- **What to hunt:** 1) booking engine and loyalty accounts — rate and award-redemption tampering; 2) World of Hyatt APIs — token scope and cross-account reservation access; 3) property microsites — upload paths and third-party embed integrity.
+- **What it means for WBC:** Vibrancy is the region's visitor economy, and booking plus loyalty is the software it runs on.
 
 ### 2026-12-13
 
