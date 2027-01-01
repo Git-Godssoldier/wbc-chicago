@@ -7,8 +7,8 @@ tracking_issue: 25
 status: active
 priority: 0
 cadence_days: 14
-last_swarmed: 2026-12-15
-swarm_count: 1
+last_swarmed: 2027-01-01
+swarm_count: 2
 open_findings: 0
 ---
 
@@ -29,6 +29,12 @@ first swarm replaces this list with what it actually finds; every later swarm re
 ## Swarm rationale
 
 One dated entry per selection, newest first: why this company, what to hunt, what it means for WBC.
+
+### 2027-01-01
+
+- **Why this company:** Rule 3 (least recently swarmed) — `last_swarmed: 2026-12-15`, `swarm_count: 1`, 17 days out and the batch's only Professional Services note.
+- **What to hunt:** project and portfolio microsite CMS upload paths and deep-link parameter handling; public asset and spec library enumeration for client-only material; client collaboration portal invite-token and cross-project access control.
+- **What it means for WBC:** Professional Services carries the region's design and build economy, and the portfolio microsite is where it advertises itself.
 
 ### 2026-12-15
 
